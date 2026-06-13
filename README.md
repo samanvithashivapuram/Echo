@@ -2,7 +2,7 @@
 > "AI remembers the conversations that build communities."
 
 ## What is ECHO?
-ECHO is an AI-powered platform that transforms events into persistent communities by combining registration data with live event interactions to build dynamic professional identities.
+ECHO is a privacy-first AI Community Intelligence Platform for professional events. It understands event context and participant interactions to discover meaningful opportunities for collaboration and helps valuable professional relationships continue long after the event ends.
 
 ## Setup
 ### Backend
