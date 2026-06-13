@@ -1,0 +1,380 @@
+{
+  "event": {
+    "id": "bwt-delhi-2026",
+    "name": "Build with TRAE",
+    "date": "June 13, 2026",
+    "venue": "Delhi, India",
+    "tracks": [
+      "FinTech & Digital Economy",
+      "Promptathon",
+      "IRL or ISL — Community Connector",
+      "Data & Analytics"
+    ],
+    "sessions": [
+      {
+        "id": "s1",
+        "title": "Building Agentic AI Systems",
+        "speaker_id": "sp1",
+        "summary": "Explored how LLM agents can autonomously plan, execute, and self-correct across multi-step tasks. Covered tool use, memory, and orchestration patterns."
+      },
+      {
+        "id": "s2",
+        "title": "Designing for Trust in AI Products",
+        "speaker_id": "sp2",
+        "summary": "Discussed how product designers can build AI interfaces that feel transparent, controllable, and human. Covered explainability, feedback loops, and ethical UI."
+      },
+      {
+        "id": "s3",
+        "title": "From Data to Decisions — Analytics at Scale",
+        "speaker_id": "sp3",
+        "summary": "Deep dive into building real-time analytics pipelines. Covered DuckDB, event-driven architectures, and turning raw logs into actionable product insights."
+      }
+    ],
+    "agenda": [
+      {
+        "time": "09:30 AM - 10:30 AM",
+        "activity": "Keynote: Building Agentic AI Systems",
+        "speaker_id": "sp1",
+        "track": "Promptathon"
+      },
+      {
+        "time": "11:00 AM - 12:00 PM",
+        "activity": "Session: Designing for Trust in AI Products",
+        "speaker_id": "sp2",
+        "track": "IRL or ISL — Community Connector"
+      },
+      {
+        "time": "01:30 PM - 02:30 PM",
+        "activity": "Session: From Data to Decisions — Analytics at Scale",
+        "speaker_id": "sp3",
+        "track": "Data & Analytics"
+      }
+    ]
+  },
+  "speakers": [
+    {
+      "id": "sp1",
+      "name": "Rohan Mehta",
+      "bio": "AI researcher and founder building autonomous agent frameworks. Previously at DeepMind.",
+      "expertise": [
+        "LLM agents",
+        "multi-agent systems",
+        "tool use",
+        "AI safety"
+      ],
+      "session_title": "Building Agentic AI Systems",
+      "session_summary": "Explored how LLM agents can autonomously plan, execute, and self-correct across multi-step tasks.",
+      "presentation_ppt_highlights": [
+        "Slide 3: Agents require state memory and scratchpads to plan effectively.",
+        "Slide 7: Human-in-the-loop triggers should be event-driven, not blocking.",
+        "Slide 12: Tool calling reliability increases 40% when routing through specialized sub-agents."
+      ],
+      "session_transcript_highlights": [
+        "We're seeing a shift from simple chat interfaces to autonomous workflows where the AI plans, acts, handles errors, and reports back.",
+        "Memory is the hardest part. How do we retrieve the right context at the right time without drowning the agent in token noise?"
+      ],
+      "future_talks": [
+        {
+          "event_name": "AI Product Summit 2026",
+          "title": "Scaling Autonomous Agents in Enterprise Workflows"
+        }
+      ]
+    },
+    {
+      "id": "sp2",
+      "name": "Priya Nair",
+      "bio": "Product designer turned AI ethicist. Leads design at a Series B startup building explainable AI tools.",
+      "expertise": [
+        "AI UX",
+        "design ethics",
+        "explainability",
+        "human-AI interaction"
+      ],
+      "session_title": "Designing for Trust in AI Products",
+      "session_summary": "How to build AI interfaces that feel transparent, controllable, and human.",
+      "presentation_ppt_highlights": [
+        "Slide 2: Trust is built on predictability and feedback loops.",
+        "Slide 5: Generative UI allows components to morph to fit the context of the user's intent.",
+        "Slide 9: Explainability should be contextual, not a dump of logs."
+      ],
+      "session_transcript_highlights": [
+        "Designers must create boundaries for the AI. Users need to feel in control even when the agent is operating autonomously.",
+        "A bad UI hides what the AI did. A premium UI highlights why it did it and what to do next."
+      ],
+      "future_talks": [
+        {
+          "event_name": "AI Product Summit 2026",
+          "title": "Ethics of Autonomous Interface Generation"
+        }
+      ]
+    },
+    {
+      "id": "sp3",
+      "name": "Karan Bhatia",
+      "bio": "Data engineer with 8 years building analytics infrastructure for fintech and healthtech companies.",
+      "expertise": [
+        "analytics pipelines",
+        "DuckDB",
+        "real-time data",
+        "SQL optimization"
+      ],
+      "session_title": "From Data to Decisions — Analytics at Scale",
+      "session_summary": "Turning raw event logs into actionable product insights using modern data tools.",
+      "presentation_ppt_highlights": [
+        "Slide 4: Modern pipelines separate ingestion from analytical compute using formats like Parquet.",
+        "Slide 8: DuckDB allows fast in-process querying for analytical workloads on standard server sizes.",
+        "Slide 14: Real-time insights drive user retention by showing dynamic updates immediately."
+      ],
+      "session_transcript_highlights": [
+        "You don't need a huge cluster to run analytics. A modern local database and smart data caching can handle millions of events on a single node.",
+        "The telemetry layer is the foundation of any community app. You must capture user events ethically to understand their needs."
+      ],
+      "future_talks": [
+        {
+          "event_name": "Modern Data Stack Conf 2026",
+          "title": "DuckDB vs ClickHouse for In-Process Telemetry Analytics"
+        }
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "id": "p1",
+      "name": "Samanvitha",
+      "role": "CS Student",
+      "college_or_company": "University",
+      "interests": [
+        "AI agents",
+        "data structures",
+        "open source"
+      ],
+      "goals": [
+        "find collaborators",
+        "learn about agentic AI",
+        "build something real"
+      ],
+      "linkedin": "https://linkedin.com/in/samanvitha-demo",
+      "questions_asked": [
+        "How do agents handle memory across long tasks?"
+      ],
+      "sessions_attended": [
+        "s1",
+        "s2"
+      ],
+      "dynamic_profile": null,
+      "continuity_history": {
+        "previous_events": ["DeFi Delhi 2025"],
+        "previous_collaborations": ["p4"],
+        "previous_shared_interests": ["open source", "smart contracts"],
+        "future_event_opt_ins": ["AI Product Summit", "Web3 Builders Summit"]
+      }
+    },
+    {
+      "id": "p2",
+      "name": "Aditya Sharma",
+      "role": "ML Engineer",
+      "college_or_company": "Startup",
+      "interests": [
+        "reinforcement learning",
+        "AI safety",
+        "autonomous systems"
+      ],
+      "goals": [
+        "meet researchers",
+        "discuss safe AI deployment"
+      ],
+      "linkedin": "https://linkedin.com/in/aditya-sharma-demo",
+      "questions_asked": [
+        "What guardrails exist for autonomous agent decisions?"
+      ],
+      "sessions_attended": [
+        "s1"
+      ],
+      "dynamic_profile": null,
+      "continuity_history": {
+        "previous_events": ["AI Agents Hackathon 2025"],
+        "previous_collaborations": [],
+        "previous_shared_interests": ["AI safety", "reinforcement learning"],
+        "future_event_opt_ins": ["AI Product Summit"]
+      }
+    },
+    {
+      "id": "p3",
+      "name": "Meera Iyer",
+      "role": "Product Designer",
+      "college_or_company": "Design Agency",
+      "interests": [
+        "AI UX",
+        "human-centered design",
+        "ethical tech"
+      ],
+      "goals": [
+        "understand how AI is changing design",
+        "find tech co-founder"
+      ],
+      "linkedin": "https://linkedin.com/in/meera-iyer-demo",
+      "questions_asked": [
+        "How do you design for AI explainability?"
+      ],
+      "sessions_attended": [
+        "s2"
+      ],
+      "dynamic_profile": null,
+      "continuity_history": {
+        "previous_events": ["Build with TRAE 2025"],
+        "previous_collaborations": ["local-demo-user"],
+        "previous_shared_interests": ["AI UX", "explainable AI"],
+        "future_event_opt_ins": ["AI Product Summit"]
+      }
+    },
+    {
+      "id": "p4",
+      "name": "Rahul Gupta",
+      "role": "Backend Developer",
+      "college_or_company": "Mid-size Tech Company",
+      "interests": [
+        "distributed systems",
+        "APIs",
+        "developer tooling"
+      ],
+      "goals": [
+        "explore AI integration in backend systems",
+        "network with builders"
+      ],
+      "linkedin": "https://linkedin.com/in/rahul-gupta-demo",
+      "questions_asked": [
+        "How do you handle latency in real-time AI pipelines?"
+      ],
+      "sessions_attended": [
+        "s3"
+      ],
+      "dynamic_profile": null,
+      "continuity_history": {
+        "previous_events": ["DeFi Delhi 2025"],
+        "previous_collaborations": ["p1"],
+        "previous_shared_interests": ["distributed systems", "APIs"],
+        "future_event_opt_ins": ["AI Product Summit"]
+      }
+    },
+    {
+      "id": "p5",
+      "name": "Ananya Krishnan",
+      "role": "Startup Founder",
+      "college_or_company": "Stealth Startup",
+      "interests": [
+        "AI products",
+        "go-to-market",
+        "community building"
+      ],
+      "goals": [
+        "validate product idea",
+        "find early adopters",
+        "meet investors"
+      ],
+      "linkedin": "https://linkedin.com/in/ananya-krishnan-demo",
+      "questions_asked": [
+        "How do you build trust with early users of AI products?"
+      ],
+      "sessions_attended": [
+        "s2",
+        "s3"
+      ],
+      "dynamic_profile": null,
+      "continuity_history": {
+        "previous_events": ["Build with TRAE 2025"],
+        "previous_collaborations": [],
+        "previous_shared_interests": ["AI products", "go-to-market"],
+        "future_event_opt_ins": ["AI Product Summit"]
+      }
+    },
+    {
+      "id": "p6",
+      "name": "Dev Patel",
+      "role": "Data Analyst",
+      "college_or_company": "Fintech Company",
+      "interests": [
+        "SQL",
+        "data visualization",
+        "business intelligence"
+      ],
+      "goals": [
+        "learn modern data stack",
+        "explore AI-assisted analytics"
+      ],
+      "linkedin": "https://linkedin.com/in/dev-patel-demo",
+      "questions_asked": [
+        "Can LLMs reliably generate SQL for complex schemas?"
+      ],
+      "sessions_attended": [
+        "s3"
+      ],
+      "dynamic_profile": null,
+      "continuity_history": {
+        "previous_events": [],
+        "previous_collaborations": [],
+        "previous_shared_interests": [],
+        "future_event_opt_ins": ["Modern Data Stack Conf 2026"]
+      }
+    },
+    {
+      "id": "p7",
+      "name": "Ishaan Malhotra",
+      "role": "DevOps Engineer",
+      "college_or_company": "Enterprise Company",
+      "interests": [
+        "MLOps",
+        "infrastructure",
+        "CI/CD",
+        "deployment pipelines"
+      ],
+      "goals": [
+        "understand AI deployment challenges",
+        "explore MLOps tooling"
+      ],
+      "linkedin": "https://linkedin.com/in/ishaan-malhotra-demo",
+      "questions_asked": [
+        "How do you version and deploy LLM-based systems reliably?"
+      ],
+      "sessions_attended": [
+        "s1",
+        "s3"
+      ],
+      "dynamic_profile": null,
+      "continuity_history": {
+        "previous_events": ["AI Agents Hackathon 2025"],
+        "previous_collaborations": [],
+        "previous_shared_interests": ["infrastructure", "MLOps"],
+        "future_event_opt_ins": []
+      }
+    },
+    {
+      "id": "p8",
+      "name": "Tanvi Rao",
+      "role": "Product Manager",
+      "college_or_company": "SaaS Company",
+      "interests": [
+        "product strategy",
+        "AI features",
+        "user research"
+      ],
+      "goals": [
+        "understand what AI capabilities are realistic to ship",
+        "meet engineers"
+      ],
+      "linkedin": "https://linkedin.com/in/tanvi-rao-demo",
+      "questions_asked": [
+        "What AI features actually retain users vs feel gimmicky?"
+      ],
+      "sessions_attended": [
+        "s2"
+      ],
+      "dynamic_profile": null,
+      "continuity_history": {
+        "previous_events": ["Build with TRAE 2025"],
+        "previous_collaborations": [],
+        "previous_shared_interests": ["product strategy"],
+        "future_event_opt_ins": ["AI Product Summit"]
+      }
+    }
+  ]
+}
