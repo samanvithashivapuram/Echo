@@ -1,4 +1,4 @@
-# 🟣 ECHO
+# 🟣 ECHO by Samanvitha
 
 ## AI Community Intelligence for Professional Events
 
